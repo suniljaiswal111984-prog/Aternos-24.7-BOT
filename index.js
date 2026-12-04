@@ -2,9 +2,9 @@ const express = require('express');
 const app = express();
 const path = require('path');
 
-const mc = require('minecraft-protocol');
-const serverHost = 'ATERNOS_SERVER_NAME & ADD_PORT_NO_BELOW';
-const serverPort = ;
+const mc = require('26.3');
+const serverHost = 'SILENTPRIME699';
+const serverPort = 23033;
 const botUsername = 'YOUR_BOT_NAME';
 const reconnectInterval = 1 * 40 * 1000;
 
